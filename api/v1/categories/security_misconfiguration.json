@@ -1,7 +1,7 @@
 {
   "category": "Security Misconfiguration",
   "slug": "security_misconfiguration",
-  "count": 12418,
+  "count": 12421,
   "pages": 13,
   "page_size": 1000,
   "injection_points": [
@@ -19,7 +19,7 @@
     },
     {
       "injection_point": "path_parameter",
-      "count": 2140
+      "count": 2143
     },
     {
       "injection_point": "query_parameter",
