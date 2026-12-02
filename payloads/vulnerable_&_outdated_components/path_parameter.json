@@ -1945,5 +1945,16 @@
       "expected_status_code": 200,
       "success_regex": "version|Server:"
     }
+  },
+  {
+    "payload_id": "OWP-474820",
+    "vulnerability_category": "Vulnerable & Outdated Components",
+    "target_technology": "Generic",
+    "injection_point": "path_parameter",
+    "payload_string": "/socket.io/?EIO=4&transport=polling&t=nuclei1",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "version|Server:"
+    }
   }
 ]

@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346243,
+  "total_payloads": 346268,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -103,7 +103,7 @@
     {
       "category": "Security Misconfiguration",
       "slug": "security_misconfiguration",
-      "count": 12421,
+      "count": 12422,
       "pages": 13,
       "page_size": 1000,
       "injection_points": [
@@ -121,7 +121,7 @@
         },
         {
           "injection_point": "path_parameter",
-          "count": 2143
+          "count": 2144
         },
         {
           "injection_point": "query_parameter",
@@ -517,7 +517,7 @@
     {
       "category": "Vulnerable & Outdated Components (CVE Paths)",
       "slug": "vulnerable_&_outdated_components_cve_paths",
-      "count": 3781,
+      "count": 3802,
       "pages": 4,
       "page_size": 1000,
       "injection_points": [
@@ -527,7 +527,7 @@
         },
         {
           "injection_point": "path_parameter",
-          "count": 2687
+          "count": 2708
         },
         {
           "injection_point": "query_parameter",
@@ -539,13 +539,13 @@
     {
       "category": "Vulnerable & Outdated Components",
       "slug": "vulnerable_&_outdated_components",
-      "count": 3721,
+      "count": 3722,
       "pages": 4,
       "page_size": 1000,
       "injection_points": [
         {
           "injection_point": "path_parameter",
-          "count": 177
+          "count": 178
         },
         {
           "injection_point": "query_parameter",
@@ -1029,7 +1029,7 @@
     {
       "category": "Identification & Authentication Failures",
       "slug": "identification_&_authentication_failures",
-      "count": 1394,
+      "count": 1396,
       "pages": 2,
       "page_size": 1000,
       "injection_points": [
@@ -1055,7 +1055,7 @@
         },
         {
           "injection_point": "path_parameter",
-          "count": 173
+          "count": 175
         },
         {
           "injection_point": "query_parameter",

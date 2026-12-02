@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346243,
+  "total_payloads": 346268,
   "total_categories": 65,
   "total_files": 188,
   "categories": {
@@ -165,7 +165,7 @@
     },
     "Identification & Authentication Failures": {
       "folder": "identification_&_authentication_failures",
-      "total": 1394,
+      "total": 1396,
       "files": {
         "body_json": {
           "file": "identification_&_authentication_failures/body_json.json",
@@ -189,7 +189,7 @@
         },
         "path_parameter": {
           "file": "identification_&_authentication_failures/path_parameter.json",
-          "count": 173
+          "count": 175
         },
         "query_parameter": {
           "file": "identification_&_authentication_failures/query_parameter.json",
@@ -933,7 +933,7 @@
     },
     "Security Misconfiguration": {
       "folder": "security_misconfiguration",
-      "total": 12421,
+      "total": 12422,
       "files": {
         "body_json": {
           "file": "security_misconfiguration/body_json.json",
@@ -949,7 +949,7 @@
         },
         "path_parameter": {
           "file": "security_misconfiguration/path_parameter.json",
-          "count": 2143
+          "count": 2144
         },
         "query_parameter": {
           "file": "security_misconfiguration/query_parameter.json",
@@ -1047,11 +1047,11 @@
     },
     "Vulnerable & Outdated Components": {
       "folder": "vulnerable_&_outdated_components",
-      "total": 3721,
+      "total": 3722,
       "files": {
         "path_parameter": {
           "file": "vulnerable_&_outdated_components/path_parameter.json",
-          "count": 177
+          "count": 178
         },
         "query_parameter": {
           "file": "vulnerable_&_outdated_components/query_parameter.json",
@@ -1069,7 +1069,7 @@
     },
     "Vulnerable & Outdated Components (CVE Paths)": {
       "folder": "vulnerable_&_outdated_components_(cve_paths)",
-      "total": 3781,
+      "total": 3802,
       "files": {
         "body_json": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/body_json.json",
@@ -1077,7 +1077,7 @@
         },
         "path_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/path_parameter.json",
-          "count": 2687
+          "count": 2708
         },
         "query_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/query_parameter.json",

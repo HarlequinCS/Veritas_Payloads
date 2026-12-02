@@ -1,13 +1,13 @@
 {
   "category": "Vulnerable & Outdated Components",
   "slug": "vulnerable_&_outdated_components",
-  "count": 3721,
+  "count": 3722,
   "pages": 4,
   "page_size": 1000,
   "injection_points": [
     {
       "injection_point": "path_parameter",
-      "count": 177
+      "count": 178
     },
     {
       "injection_point": "query_parameter",
