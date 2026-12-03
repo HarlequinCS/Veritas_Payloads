@@ -1,7 +1,7 @@
 {
   "category": "Broken Access Control",
   "slug": "broken_access_control",
-  "count": 1302,
+  "count": 1304,
   "pages": 2,
   "page_size": 1000,
   "injection_points": [
@@ -23,7 +23,7 @@
     },
     {
       "injection_point": "query_parameter",
-      "count": 1207
+      "count": 1209
     }
   ],
   "first_page": "categories/broken_access_control/page/1.json"

@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346268,
+  "total_payloads": 346286,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -35,7 +35,7 @@
     {
       "category": "Injection (LFI/RFI)",
       "slug": "injection_lfi_rfi",
-      "count": 54212,
+      "count": 54213,
       "pages": 55,
       "page_size": 1000,
       "injection_points": [
@@ -57,7 +57,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 29843
+          "count": 29844
         }
       ],
       "first_page": "categories/injection_lfi_rfi/page/1.json"
@@ -65,7 +65,7 @@
     {
       "category": "Injection (XSS)",
       "slug": "injection_xss",
-      "count": 15906,
+      "count": 15907,
       "pages": 16,
       "page_size": 1000,
       "injection_points": [
@@ -95,7 +95,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 14941
+          "count": 14942
         }
       ],
       "first_page": "categories/injection_xss/page/1.json"
@@ -171,7 +171,7 @@
     {
       "category": "Injection (SQLi)",
       "slug": "injection_sqli",
-      "count": 7897,
+      "count": 7900,
       "pages": 8,
       "page_size": 1000,
       "injection_points": [
@@ -197,7 +197,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 7434
+          "count": 7437
         }
       ],
       "first_page": "categories/injection_sqli/page/1.json"
@@ -489,6 +489,28 @@
       "first_page": "categories/injection_xxe/page/1.json"
     },
     {
+      "category": "Vulnerable & Outdated Components (CVE Paths)",
+      "slug": "vulnerable_&_outdated_components_cve_paths",
+      "count": 3807,
+      "pages": 4,
+      "page_size": 1000,
+      "injection_points": [
+        {
+          "injection_point": "body_json",
+          "count": 4
+        },
+        {
+          "injection_point": "path_parameter",
+          "count": 2713
+        },
+        {
+          "injection_point": "query_parameter",
+          "count": 1090
+        }
+      ],
+      "first_page": "categories/vulnerable_&_outdated_components_cve_paths/page/1.json"
+    },
+    {
       "category": "Cryptographic Failures",
       "slug": "cryptographic_failures",
       "count": 3804,
@@ -513,28 +535,6 @@
         }
       ],
       "first_page": "categories/cryptographic_failures/page/1.json"
-    },
-    {
-      "category": "Vulnerable & Outdated Components (CVE Paths)",
-      "slug": "vulnerable_&_outdated_components_cve_paths",
-      "count": 3802,
-      "pages": 4,
-      "page_size": 1000,
-      "injection_points": [
-        {
-          "injection_point": "body_json",
-          "count": 4
-        },
-        {
-          "injection_point": "path_parameter",
-          "count": 2708
-        },
-        {
-          "injection_point": "query_parameter",
-          "count": 1090
-        }
-      ],
-      "first_page": "categories/vulnerable_&_outdated_components_cve_paths/page/1.json"
     },
     {
       "category": "Vulnerable & Outdated Components",
@@ -945,13 +945,13 @@
     {
       "category": "Injection (Open Redirect)",
       "slug": "injection_open_redirect",
-      "count": 1637,
+      "count": 1638,
       "pages": 2,
       "page_size": 1000,
       "injection_points": [
         {
           "injection_point": "body_json",
-          "count": 1
+          "count": 2
         },
         {
           "injection_point": "path_parameter",
@@ -1029,13 +1029,13 @@
     {
       "category": "Identification & Authentication Failures",
       "slug": "identification_&_authentication_failures",
-      "count": 1396,
+      "count": 1401,
       "pages": 2,
       "page_size": 1000,
       "injection_points": [
         {
           "injection_point": "body_json",
-          "count": 2
+          "count": 3
         },
         {
           "injection_point": "body_xml",
@@ -1055,11 +1055,11 @@
         },
         {
           "injection_point": "path_parameter",
-          "count": 175
+          "count": 176
         },
         {
           "injection_point": "query_parameter",
-          "count": 367
+          "count": 370
         }
       ],
       "first_page": "categories/identification_&_authentication_failures/page/1.json"
@@ -1085,7 +1085,7 @@
     {
       "category": "Broken Access Control",
       "slug": "broken_access_control",
-      "count": 1302,
+      "count": 1304,
       "pages": 2,
       "page_size": 1000,
       "injection_points": [
@@ -1107,7 +1107,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 1207
+          "count": 1209
         }
       ],
       "first_page": "categories/broken_access_control/page/1.json"

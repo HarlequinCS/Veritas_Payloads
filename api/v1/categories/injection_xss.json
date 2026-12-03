@@ -1,7 +1,7 @@
 {
   "category": "Injection (XSS)",
   "slug": "injection_xss",
-  "count": 15906,
+  "count": 15907,
   "pages": 16,
   "page_size": 1000,
   "injection_points": [
@@ -31,7 +31,7 @@
     },
     {
       "injection_point": "query_parameter",
-      "count": 14941
+      "count": 14942
     }
   ],
   "first_page": "categories/injection_xss/page/1.json"

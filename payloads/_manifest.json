@@ -1,11 +1,11 @@
 {
-  "total_payloads": 346268,
+  "total_payloads": 346286,
   "total_categories": 65,
   "total_files": 188,
   "categories": {
     "Broken Access Control": {
       "folder": "broken_access_control",
-      "total": 1302,
+      "total": 1304,
       "files": {
         "body_json": {
           "file": "broken_access_control/body_json.json",
@@ -25,7 +25,7 @@
         },
         "query_parameter": {
           "file": "broken_access_control/query_parameter.json",
-          "count": 1207
+          "count": 1209
         }
       }
     },
@@ -165,11 +165,11 @@
     },
     "Identification & Authentication Failures": {
       "folder": "identification_&_authentication_failures",
-      "total": 1396,
+      "total": 1401,
       "files": {
         "body_json": {
           "file": "identification_&_authentication_failures/body_json.json",
-          "count": 2
+          "count": 3
         },
         "body_xml": {
           "file": "identification_&_authentication_failures/body_xml.json",
@@ -189,11 +189,11 @@
         },
         "path_parameter": {
           "file": "identification_&_authentication_failures/path_parameter.json",
-          "count": 175
+          "count": 176
         },
         "query_parameter": {
           "file": "identification_&_authentication_failures/query_parameter.json",
-          "count": 367
+          "count": 370
         }
       }
     },
@@ -409,7 +409,7 @@
     },
     "Injection (LFI/RFI)": {
       "folder": "injection_(lfi_rfi)",
-      "total": 54212,
+      "total": 54213,
       "files": {
         "body_json": {
           "file": "injection_(lfi_rfi)/body_json.json",
@@ -429,7 +429,7 @@
         },
         "query_parameter": {
           "file": "injection_(lfi_rfi)/query_parameter.json",
-          "count": 29843
+          "count": 29844
         }
       }
     },
@@ -459,11 +459,11 @@
     },
     "Injection (Open Redirect)": {
       "folder": "injection_(open_redirect)",
-      "total": 1637,
+      "total": 1638,
       "files": {
         "body_json": {
           "file": "injection_(open_redirect)/body_json.json",
-          "count": 1
+          "count": 2
         },
         "path_parameter": {
           "file": "injection_(open_redirect)/path_parameter.json",
@@ -523,7 +523,7 @@
     },
     "Injection (SQLi)": {
       "folder": "injection_(sqli)",
-      "total": 7897,
+      "total": 7900,
       "files": {
         "body_json": {
           "file": "injection_(sqli)/body_json.json",
@@ -547,7 +547,7 @@
         },
         "query_parameter": {
           "file": "injection_(sqli)/query_parameter.json",
-          "count": 7434
+          "count": 7437
         }
       }
     },
@@ -695,7 +695,7 @@
     },
     "Injection (XSS)": {
       "folder": "injection_(xss)",
-      "total": 15906,
+      "total": 15907,
       "files": {
         "body_json": {
           "file": "injection_(xss)/body_json.json",
@@ -723,7 +723,7 @@
         },
         "query_parameter": {
           "file": "injection_(xss)/query_parameter.json",
-          "count": 14941
+          "count": 14942
         }
       }
     },
@@ -1069,7 +1069,7 @@
     },
     "Vulnerable & Outdated Components (CVE Paths)": {
       "folder": "vulnerable_&_outdated_components_(cve_paths)",
-      "total": 3802,
+      "total": 3807,
       "files": {
         "body_json": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/body_json.json",
@@ -1077,7 +1077,7 @@
         },
         "path_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/path_parameter.json",
-          "count": 2708
+          "count": 2713
         },
         "query_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/query_parameter.json",

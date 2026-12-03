@@ -81757,5 +81757,38 @@
       "expected_status_code": 200,
       "success_regex": "sql|syntax|mysql|oracle|postgres|sqlite|odbc"
     }
+  },
+  {
+    "payload_id": "OWP-474828",
+    "vulnerability_category": "Injection (SQLi)",
+    "target_technology": "MySQL",
+    "injection_point": "query_parameter",
+    "payload_string": "The payload that will be used to exploit the injection point. Sub-tag: <request> What to inject for this test. Sub-tag: <payload> The payload to test for. Sub-tag: <comment> Comment to append to the payload, before the suffix. Sub-tag: <char> Character to use to bruteforce number of columns in UNION query SQL injection tests. Sub-tag: <columns> Range of columns to test for in UNION query SQL injection tests. Sub-tag: <response> How to identify if the injected payload succeeded. Sub-tag: <comparison> Perform a request with this string as the payload and compare the response with the <payload> response. Apply the comparison algorithm. NOTE: useful to test for boolean-based blind SQL injections. Sub-tag: <grep> Regular expression to grep for in the response body. NOTE: useful to test for error-based SQL injection. Sub-tag: <time> Time in seconds to wait before the response is returned. NOTE: useful to test for time-based blind and stacked queries SQL injections. Sub-tag: <union> Calls unionTest() function. NOTE: useful to test for UNION query (inband) SQL injection. Sub-tag: <details> Which details can be inferred if the payload succeeds. Sub-tag: <dbms> What is the database management system (e.g. MySQL). Sub-tag: <dbms_version> What is the database management system version (e.g. 5.0.51). Sub-tag: <os> What is the database management system underlying operating system. <test> <title></title> <stype></stype> <level></level> <risk></risk> <clause></clause> <where></where> <vector>",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "sql|syntax|mysql|oracle|postgres|sqlite|odbc"
+    }
+  },
+  {
+    "payload_id": "OWP-474829",
+    "vulnerability_category": "Injection (SQLi)",
+    "target_technology": "MySQL",
+    "injection_point": "query_parameter",
+    "payload_string": "<comment> <suffix>' string. Valid values: 1: Append the string to the parameter original value 2: Replace the parameter original value with a negative random integer value and append our string 3: Replace the parameter original value with our string Sub-tag: <vector> The payload that will be used to exploit the injection point. Sub-tag: <request> What to inject for this test. Sub-tag: <payload> The payload to test for. Sub-tag: <comment> Comment to append to the payload, before the suffix. Sub-tag: <char> Character to use to bruteforce number of columns in UNION query SQL injection tests. Sub-tag: <columns> Range of columns to test for in UNION query SQL injection tests. Sub-tag: <response> How to identify if the injected payload succeeded. Sub-tag: <comparison> Perform a request with this string as the payload and compare the response with the <payload> response. Apply the comparison algorithm. NOTE: useful to test for boolean-based blind SQL injections. Sub-tag: <grep> Regular expression to grep for in the response body. NOTE: useful to test for error-based SQL injection. Sub-tag: <time> Time in seconds to wait before the response is returned. NOTE: useful to test for time-based blind and stacked queries SQL injections. Sub-tag: <union> Calls unionTest() function. NOTE: useful to test for UNION query (inband) SQL injection. Sub-tag: <details> Which details can be inferred if the payload succeeds. Sub-tag: <dbms> What is the database management system (e.g. MySQL). Sub-tag: <dbms_version> What is the database management system version (e.g. 5.0.51). Sub-tag: <os> What is the database management system underlying operating system. <test> <title></title> <stype></stype> <level></level> <risk></risk> <clause></clause> <where></where> <vector></vector> <request> <payload>",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "sql|syntax|mysql|oracle|postgres|sqlite|odbc"
+    }
+  },
+  {
+    "payload_id": "OWP-474834",
+    "vulnerability_category": "Injection (SQLi)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "at line 1<BR><B><FONT COLOR=DARKRED>SQL QUERY FAILURE:</FONT></B> SELECT * FROM xcart_products_lng WHERE code=",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "sql|syntax|mysql|oracle|postgres|sqlite|odbc"
+    }
   }
 ]

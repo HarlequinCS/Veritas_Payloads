@@ -1,13 +1,13 @@
 {
   "category": "Injection (Open Redirect)",
   "slug": "injection_open_redirect",
-  "count": 1637,
+  "count": 1638,
   "pages": 2,
   "page_size": 1000,
   "injection_points": [
     {
       "injection_point": "body_json",
-      "count": 1
+      "count": 2
     },
     {
       "injection_point": "path_parameter",

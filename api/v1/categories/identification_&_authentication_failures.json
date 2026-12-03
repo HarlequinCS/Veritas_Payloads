@@ -1,13 +1,13 @@
 {
   "category": "Identification & Authentication Failures",
   "slug": "identification_&_authentication_failures",
-  "count": 1396,
+  "count": 1401,
   "pages": 2,
   "page_size": 1000,
   "injection_points": [
     {
       "injection_point": "body_json",
-      "count": 2
+      "count": 3
     },
     {
       "injection_point": "body_xml",
@@ -27,11 +27,11 @@
     },
     {
       "injection_point": "path_parameter",
-      "count": 175
+      "count": 176
     },
     {
       "injection_point": "query_parameter",
-      "count": 367
+      "count": 370
     }
   ],
   "first_page": "categories/identification_&_authentication_failures/page/1.json"

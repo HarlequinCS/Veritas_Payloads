@@ -1,7 +1,7 @@
 {
   "category": "Injection (LFI/RFI)",
   "slug": "injection_lfi_rfi",
-  "count": 54212,
+  "count": 54213,
   "pages": 55,
   "page_size": 1000,
   "injection_points": [
@@ -23,7 +23,7 @@
     },
     {
       "injection_point": "query_parameter",
-      "count": 29843
+      "count": 29844
     }
   ],
   "first_page": "categories/injection_lfi_rfi/page/1.json"

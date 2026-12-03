@@ -9,5 +9,16 @@
       "expected_status_code": 302,
       "success_regex": "^https?://"
     }
+  },
+  {
+    "payload_id": "OWP-474839",
+    "vulnerability_category": "Injection (Open Redirect)",
+    "target_technology": "Generic",
+    "injection_point": "body_json",
+    "payload_string": "[-] IdP issuer not found (SSO redirect). Pass --issuer https://idp/.../realms/xxx",
+    "validation": {
+      "expected_status_code": 302,
+      "success_regex": "^https?://"
+    }
   }
 ]
