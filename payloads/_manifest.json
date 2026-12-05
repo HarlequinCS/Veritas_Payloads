@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346288,
+  "total_payloads": 346302,
   "total_categories": 65,
   "total_files": 188,
   "categories": {
@@ -629,7 +629,7 @@
     },
     "Injection (Unrestricted File Upload)": {
       "folder": "injection_(unrestricted_file_upload)",
-      "total": 6134,
+      "total": 6148,
       "files": {
         "body_json": {
           "file": "injection_(unrestricted_file_upload)/body_json.json",
@@ -637,7 +637,7 @@
         },
         "file_upload": {
           "file": "injection_(unrestricted_file_upload)/file_upload.json",
-          "count": 5986
+          "count": 5996
         },
         "form_parameter": {
           "file": "injection_(unrestricted_file_upload)/form_parameter.json",
@@ -649,7 +649,7 @@
         },
         "path_parameter": {
           "file": "injection_(unrestricted_file_upload)/path_parameter.json",
-          "count": 61
+          "count": 65
         },
         "query_parameter": {
           "file": "injection_(unrestricted_file_upload)/query_parameter.json",

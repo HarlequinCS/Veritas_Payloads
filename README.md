@@ -1,6 +1,6 @@
 # OWASP Top 10 Payload Dataset
 
-A comprehensive, structured collection of **346,288 unique payload strings** covering all OWASP Top 10 (2025) vulnerability categories, curated from industry-standard security testing wordlists, exploit databases, and CWE mappings.
+A comprehensive, structured collection of **346,302 unique payload strings** covering all OWASP Top 10 (2025) vulnerability categories, curated from industry-standard security testing wordlists, exploit databases, and CWE mappings.
 
 > **Interactive Dashboard:** Explore the dataset visually at [`index.html`](index.html) — a professional static dashboard built with HTML, CSS, and JavaScript. Served automatically via GitHub Pages from the root.
 
@@ -8,7 +8,7 @@ A comprehensive, structured collection of **346,288 unique payload strings** cov
 
 | Metric | Value |
 |--------|-------|
-| Total Payloads | 346,288 |
+| Total Payloads | 346,302 |
 | Vulnerability Categories | 65 |
 | Organized Files | 188 |
 | Total Size (JSON) | ~115 MB |
@@ -37,7 +37,7 @@ Each payload entry follows a consistent schema:
 The dataset is available in two forms:
 
 ### Unified JSON
-- **`owasp_top10_payloads.json`** — single file containing all 346,288 entries
+- **`owasp_top10_payloads.json`** — single file containing all 346,302 entries
 
 ### Organized Directory
 
@@ -65,7 +65,7 @@ Example: `payloads/injection_(sqli)/query_parameter.json` contains SQL injection
 | **Security Misconfiguration** | A02 | 12,422 |
 | **Injection (Command Injection)** | A05 | 11,991 |
 | **Injection (SQLi)** | A05 | 7,900 |
-| **Injection (Unrestricted File Upload)** | A05 | 6,134 |
+| **Injection (Unrestricted File Upload)** | A05 | 6,148 |
 | **Injection (LDAP)** | A05 | 5,949 |
 | _Mishandling of Exceptional Conditions (Null/Type/Zero Errors)_ | — | 5,071 |
 | **Web Cache Deception** | A02 | 4,583 |

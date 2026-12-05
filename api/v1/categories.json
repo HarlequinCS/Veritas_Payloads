@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346288,
+  "total_payloads": 346302,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -205,7 +205,7 @@
     {
       "category": "Injection (Unrestricted File Upload)",
       "slug": "injection_unrestricted_file_upload",
-      "count": 6134,
+      "count": 6148,
       "pages": 7,
       "page_size": 1000,
       "injection_points": [
@@ -215,7 +215,7 @@
         },
         {
           "injection_point": "file_upload",
-          "count": 5986
+          "count": 5996
         },
         {
           "injection_point": "form_parameter",
@@ -227,7 +227,7 @@
         },
         {
           "injection_point": "path_parameter",
-          "count": 61
+          "count": 65
         },
         {
           "injection_point": "query_parameter",
