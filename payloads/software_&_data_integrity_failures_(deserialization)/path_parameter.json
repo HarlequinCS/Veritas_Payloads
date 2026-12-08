@@ -9,5 +9,16 @@
       "expected_status_code": 200,
       "success_regex": "unserialize|ObjectInputStream|pickle"
     }
+  },
+  {
+    "payload_id": "OWP-474865",
+    "vulnerability_category": "Software & Data Integrity Failures (Deserialization)",
+    "target_technology": "Generic",
+    "injection_point": "path_parameter",
+    "payload_string": "/roller-ui/login.rol",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "unserialize|ObjectInputStream|pickle"
+    }
   }
 ]

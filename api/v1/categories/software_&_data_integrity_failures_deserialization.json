@@ -1,7 +1,7 @@
 {
   "category": "Software & Data Integrity Failures (Deserialization)",
   "slug": "software_&_data_integrity_failures_deserialization",
-  "count": 4026,
+  "count": 4027,
   "pages": 5,
   "page_size": 1000,
   "injection_points": [
@@ -35,7 +35,7 @@
     },
     {
       "injection_point": "path_parameter",
-      "count": 1
+      "count": 2
     },
     {
       "injection_point": "query_parameter",
