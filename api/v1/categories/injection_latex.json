@@ -1,13 +1,17 @@
 {
   "category": "Injection (LaTeX)",
   "slug": "injection_latex",
-  "count": 1149,
+  "count": 1150,
   "pages": 2,
   "page_size": 1000,
   "injection_points": [
     {
       "injection_point": "form_parameter",
       "count": 1149
+    },
+    {
+      "injection_point": "query_parameter",
+      "count": 1
     }
   ],
   "first_page": "categories/injection_latex/page/1.json"

@@ -1,0 +1,13 @@
+[
+  {
+    "payload_id": "OWP-474890",
+    "vulnerability_category": "Vulnerable & Outdated Components (CVE Paths)",
+    "target_technology": "Generic",
+    "injection_point": "header",
+    "payload_string": "Content-Type: multipart/form-data; boundary=------------------------boundary",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "version|vulnerable"
+    }
+  }
+]

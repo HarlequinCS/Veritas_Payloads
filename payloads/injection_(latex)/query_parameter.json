@@ -1,0 +1,13 @@
+[
+  {
+    "payload_id": "OWP-474899",
+    "vulnerability_category": "Injection (LaTeX)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "\\the\\numexpr 7*7\\relax",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": ""
+    }
+  }
+]

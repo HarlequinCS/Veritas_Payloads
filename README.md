@@ -1,6 +1,6 @@
 # OWASP Top 10 Payload Dataset
 
-A comprehensive, structured collection of **346,314 unique payload strings** covering all OWASP Top 10 (2025) vulnerability categories, curated from industry-standard security testing wordlists, exploit databases, and CWE mappings.
+A comprehensive, structured collection of **346,345 unique payload strings** covering all OWASP Top 10 (2025) vulnerability categories, curated from industry-standard security testing wordlists, exploit databases, and CWE mappings.
 
 > **Interactive Dashboard:** Explore the dataset visually at [`index.html`](index.html) — a professional static dashboard built with HTML, CSS, and JavaScript. Served automatically via GitHub Pages from the root.
 
@@ -8,9 +8,9 @@ A comprehensive, structured collection of **346,314 unique payload strings** cov
 
 | Metric | Value |
 |--------|-------|
-| Total Payloads | 346,314 |
+| Total Payloads | 346,345 |
 | Vulnerability Categories | 65 |
-| Organized Files | 188 |
+| Organized Files | 190 |
 | Total Size (JSON) | ~115 MB |
 | OWASP Version | 2025 (all 10 categories covered) |
 
@@ -37,7 +37,7 @@ Each payload entry follows a consistent schema:
 The dataset is available in two forms:
 
 ### Unified JSON
-- **`owasp_top10_payloads.json`** — single file containing all 346,314 entries
+- **`owasp_top10_payloads.json`** — single file containing all 346,345 entries
 
 ### Organized Directory
 
@@ -76,7 +76,7 @@ Example: `payloads/injection_(sqli)/query_parameter.json` contains SQL injection
 | **Software & Data Integrity Failures (Deserialization)** | A08 | 4,027 |
 | **Injection (CRLF)** | A05 | 3,915 |
 | **Injection (XXE)** | A05 | 3,852 |
-| _Vulnerable & Outdated Components (CVE Paths)_ | — | 3,817 |
+| _Vulnerable & Outdated Components (CVE Paths)_ | — | 3,847 |
 | **Cryptographic Failures** | A04 | 3,804 |
 | **Vulnerable & Outdated Components** | A03 | 3,722 |
 | **Injection (SSI)** | A05 | 3,696 |
@@ -112,7 +112,7 @@ Example: `payloads/injection_(sqli)/query_parameter.json` contains SQL injection
 | **Injection (GraphQL)** | A05 | 1,205 |
 | **Injection (DOM Clobbering)** | A05 | 1,192 |
 | _HTTP Parameter Pollution (Duplicate Params)_ | — | 1,172 |
-| **Injection (LaTeX)** | A05 | 1,149 |
+| **Injection (LaTeX)** | A05 | 1,150 |
 | **Injection (XSLT)** | A05 | 1,133 |
 | _Software Supply Chain Failures (Vuln Dependency Versions)_ | — | 1,116 |
 | _Insecure Design (Rate Limit Bypass)_ | — | 1,115 |

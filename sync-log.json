@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-08T06:00:56Z",
-  "dataset_total": 346314,
+  "updated_at": "2026-12-09T03:22:22Z",
+  "dataset_total": 346345,
   "runs": [
+    {
+      "run_id": "48220126398",
+      "ran_at": "2026-12-09T03:22:22Z",
+      "trigger": "schedule",
+      "added": 31,
+      "total_after": 346345,
+      "elapsed_seconds": 8,
+      "sources": [
+        {
+          "name": "PayloadsAllTheThings",
+          "added": 31
+        }
+      ],
+      "run_url": "https://github.com/HarlequinCS/Veritas_Payloads/actions/runs/48220126398"
+    },
     {
       "run_id": "47998501983",
       "ran_at": "2026-12-08T06:00:56Z",

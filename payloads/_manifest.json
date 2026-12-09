@@ -1,7 +1,7 @@
 {
-  "total_payloads": 346314,
+  "total_payloads": 346345,
   "total_categories": 65,
-  "total_files": 188,
+  "total_files": 190,
   "categories": {
     "Broken Access Control": {
       "folder": "broken_access_control",
@@ -435,11 +435,15 @@
     },
     "Injection (LaTeX)": {
       "folder": "injection_(latex)",
-      "total": 1149,
+      "total": 1150,
       "files": {
         "form_parameter": {
           "file": "injection_(latex)/form_parameter.json",
           "count": 1149
+        },
+        "query_parameter": {
+          "file": "injection_(latex)/query_parameter.json",
+          "count": 1
         }
       }
     },
@@ -1069,11 +1073,15 @@
     },
     "Vulnerable & Outdated Components (CVE Paths)": {
       "folder": "vulnerable_&_outdated_components_(cve_paths)",
-      "total": 3817,
+      "total": 3847,
       "files": {
         "body_json": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/body_json.json",
           "count": 4
+        },
+        "header": {
+          "file": "vulnerable_&_outdated_components_(cve_paths)/header.json",
+          "count": 1
         },
         "path_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/path_parameter.json",
@@ -1081,7 +1089,7 @@
         },
         "query_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/query_parameter.json",
-          "count": 1090
+          "count": 1119
         }
       }
     },
