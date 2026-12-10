@@ -1,7 +1,7 @@
 {
   "category": "Vulnerable & Outdated Components (CVE Paths)",
   "slug": "vulnerable_&_outdated_components_cve_paths",
-  "count": 3847,
+  "count": 3848,
   "pages": 4,
   "page_size": 1000,
   "injection_points": [
@@ -15,7 +15,7 @@
     },
     {
       "injection_point": "path_parameter",
-      "count": 2723
+      "count": 2724
     },
     {
       "injection_point": "query_parameter",

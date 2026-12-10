@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346345,
+  "total_payloads": 346352,
   "total_categories": 65,
   "total_files": 190,
   "categories": {
@@ -937,7 +937,7 @@
     },
     "Security Misconfiguration": {
       "folder": "security_misconfiguration",
-      "total": 12425,
+      "total": 12431,
       "files": {
         "body_json": {
           "file": "security_misconfiguration/body_json.json",
@@ -949,15 +949,15 @@
         },
         "header": {
           "file": "security_misconfiguration/header.json",
-          "count": 5
+          "count": 6
         },
         "path_parameter": {
           "file": "security_misconfiguration/path_parameter.json",
-          "count": 2147
+          "count": 2149
         },
         "query_parameter": {
           "file": "security_misconfiguration/query_parameter.json",
-          "count": 5239
+          "count": 5242
         },
         "response_body": {
           "file": "security_misconfiguration/response_body.json",
@@ -1073,7 +1073,7 @@
     },
     "Vulnerable & Outdated Components (CVE Paths)": {
       "folder": "vulnerable_&_outdated_components_(cve_paths)",
-      "total": 3847,
+      "total": 3848,
       "files": {
         "body_json": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/body_json.json",
@@ -1085,7 +1085,7 @@
         },
         "path_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/path_parameter.json",
-          "count": 2723
+          "count": 2724
         },
         "query_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/query_parameter.json",
