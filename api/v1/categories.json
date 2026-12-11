@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346352,
+  "total_payloads": 346353,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -491,7 +491,7 @@
     {
       "category": "Vulnerable & Outdated Components (CVE Paths)",
       "slug": "vulnerable_&_outdated_components_cve_paths",
-      "count": 3848,
+      "count": 3849,
       "pages": 4,
       "page_size": 1000,
       "injection_points": [
@@ -505,7 +505,7 @@
         },
         {
           "injection_point": "path_parameter",
-          "count": 2724
+          "count": 2725
         },
         {
           "injection_point": "query_parameter",

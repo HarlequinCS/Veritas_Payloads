@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346352,
+  "total_payloads": 346353,
   "total_categories": 65,
   "total_files": 190,
   "categories": {
@@ -1073,7 +1073,7 @@
     },
     "Vulnerable & Outdated Components (CVE Paths)": {
       "folder": "vulnerable_&_outdated_components_(cve_paths)",
-      "total": 3848,
+      "total": 3849,
       "files": {
         "body_json": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/body_json.json",
@@ -1085,7 +1085,7 @@
         },
         "path_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/path_parameter.json",
-          "count": 2724
+          "count": 2725
         },
         "query_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/query_parameter.json",
