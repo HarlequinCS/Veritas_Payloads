@@ -1,6 +1,6 @@
 # OWASP Top 10 Payload Dataset
 
-A comprehensive, structured collection of **346,356 unique payload strings** covering all OWASP Top 10 (2025) vulnerability categories, curated from industry-standard security testing wordlists, exploit databases, and CWE mappings.
+A comprehensive, structured collection of **346,373 unique payload strings** covering all OWASP Top 10 (2025) vulnerability categories, curated from industry-standard security testing wordlists, exploit databases, and CWE mappings.
 
 > **Interactive Dashboard:** Explore the dataset visually at [`index.html`](index.html) — a professional static dashboard built with HTML, CSS, and JavaScript. Served automatically via GitHub Pages from the root.
 
@@ -8,7 +8,7 @@ A comprehensive, structured collection of **346,356 unique payload strings** cov
 
 | Metric | Value |
 |--------|-------|
-| Total Payloads | 346,356 |
+| Total Payloads | 346,373 |
 | Vulnerability Categories | 65 |
 | Organized Files | 190 |
 | Total Size (JSON) | ~115 MB |
@@ -37,7 +37,7 @@ Each payload entry follows a consistent schema:
 The dataset is available in two forms:
 
 ### Unified JSON
-- **`owasp_top10_payloads.json`** — single file containing all 346,356 entries
+- **`owasp_top10_payloads.json`** — single file containing all 346,373 entries
 
 ### Organized Directory
 
@@ -63,7 +63,7 @@ Example: `payloads/injection_(sqli)/query_parameter.json` contains SQL injection
 | **Injection (LFI/RFI)** | A05 | 54,213 |
 | **Injection (XSS)** | A05 | 15,907 |
 | **Security Misconfiguration** | A02 | 12,431 |
-| **Injection (Command Injection)** | A05 | 11,992 |
+| **Injection (Command Injection)** | A05 | 11,994 |
 | **Injection (SQLi)** | A05 | 7,900 |
 | **Injection (Unrestricted File Upload)** | A05 | 6,148 |
 | **Injection (LDAP)** | A05 | 5,949 |
@@ -75,8 +75,8 @@ Example: `payloads/injection_(sqli)/query_parameter.json` contains SQL injection
 | **Injection (SSTI)** | A05 | 4,062 |
 | **Software & Data Integrity Failures (Deserialization)** | A08 | 4,027 |
 | **Injection (CRLF)** | A05 | 3,915 |
+| _Vulnerable & Outdated Components (CVE Paths)_ | — | 3,866 |
 | **Injection (XXE)** | A05 | 3,852 |
-| _Vulnerable & Outdated Components (CVE Paths)_ | — | 3,851 |
 | **Cryptographic Failures** | A04 | 3,804 |
 | **Vulnerable & Outdated Components** | A03 | 3,722 |
 | **Injection (SSI)** | A05 | 3,696 |

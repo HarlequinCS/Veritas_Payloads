@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346356,
+  "total_payloads": 346373,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -137,7 +137,7 @@
     {
       "category": "Injection (Command Injection)",
       "slug": "injection_command_injection",
-      "count": 11992,
+      "count": 11994,
       "pages": 12,
       "page_size": 1000,
       "injection_points": [
@@ -163,7 +163,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 11508
+          "count": 11510
         }
       ],
       "first_page": "categories/injection_command_injection/page/1.json"
@@ -467,6 +467,32 @@
       "first_page": "categories/injection_crlf/page/1.json"
     },
     {
+      "category": "Vulnerable & Outdated Components (CVE Paths)",
+      "slug": "vulnerable_&_outdated_components_cve_paths",
+      "count": 3866,
+      "pages": 4,
+      "page_size": 1000,
+      "injection_points": [
+        {
+          "injection_point": "body_json",
+          "count": 4
+        },
+        {
+          "injection_point": "header",
+          "count": 1
+        },
+        {
+          "injection_point": "path_parameter",
+          "count": 2741
+        },
+        {
+          "injection_point": "query_parameter",
+          "count": 1120
+        }
+      ],
+      "first_page": "categories/vulnerable_&_outdated_components_cve_paths/page/1.json"
+    },
+    {
       "category": "Injection (XXE)",
       "slug": "injection_xxe",
       "count": 3852,
@@ -487,32 +513,6 @@
         }
       ],
       "first_page": "categories/injection_xxe/page/1.json"
-    },
-    {
-      "category": "Vulnerable & Outdated Components (CVE Paths)",
-      "slug": "vulnerable_&_outdated_components_cve_paths",
-      "count": 3851,
-      "pages": 4,
-      "page_size": 1000,
-      "injection_points": [
-        {
-          "injection_point": "body_json",
-          "count": 4
-        },
-        {
-          "injection_point": "header",
-          "count": 1
-        },
-        {
-          "injection_point": "path_parameter",
-          "count": 2726
-        },
-        {
-          "injection_point": "query_parameter",
-          "count": 1120
-        }
-      ],
-      "first_page": "categories/vulnerable_&_outdated_components_cve_paths/page/1.json"
     },
     {
       "category": "Cryptographic Failures",
