@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346383,
+  "total_payloads": 346389,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -137,13 +137,13 @@
     {
       "category": "Injection (Command Injection)",
       "slug": "injection_command_injection",
-      "count": 11994,
+      "count": 11998,
       "pages": 12,
       "page_size": 1000,
       "injection_points": [
         {
           "injection_point": "body_json",
-          "count": 27
+          "count": 28
         },
         {
           "injection_point": "body_xml",
@@ -163,7 +163,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 11510
+          "count": 11513
         }
       ],
       "first_page": "categories/injection_command_injection/page/1.json"
@@ -469,7 +469,7 @@
     {
       "category": "Vulnerable & Outdated Components (CVE Paths)",
       "slug": "vulnerable_&_outdated_components_cve_paths",
-      "count": 3876,
+      "count": 3878,
       "pages": 4,
       "page_size": 1000,
       "injection_points": [
@@ -483,7 +483,7 @@
         },
         {
           "injection_point": "path_parameter",
-          "count": 2746
+          "count": 2748
         },
         {
           "injection_point": "query_parameter",

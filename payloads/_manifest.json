@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346383,
+  "total_payloads": 346389,
   "total_categories": 65,
   "total_files": 190,
   "categories": {
@@ -319,11 +319,11 @@
     },
     "Injection (Command Injection)": {
       "folder": "injection_(command_injection)",
-      "total": 11994,
+      "total": 11998,
       "files": {
         "body_json": {
           "file": "injection_(command_injection)/body_json.json",
-          "count": 27
+          "count": 28
         },
         "body_xml": {
           "file": "injection_(command_injection)/body_xml.json",
@@ -343,7 +343,7 @@
         },
         "query_parameter": {
           "file": "injection_(command_injection)/query_parameter.json",
-          "count": 11510
+          "count": 11513
         }
       }
     },
@@ -1073,7 +1073,7 @@
     },
     "Vulnerable & Outdated Components (CVE Paths)": {
       "folder": "vulnerable_&_outdated_components_(cve_paths)",
-      "total": 3876,
+      "total": 3878,
       "files": {
         "body_json": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/body_json.json",
@@ -1085,7 +1085,7 @@
         },
         "path_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/path_parameter.json",
-          "count": 2746
+          "count": 2748
         },
         "query_parameter": {
           "file": "vulnerable_&_outdated_components_(cve_paths)/query_parameter.json",
