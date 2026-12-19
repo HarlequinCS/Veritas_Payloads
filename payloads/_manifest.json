@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346389,
+  "total_payloads": 346390,
   "total_categories": 65,
   "total_files": 190,
   "categories": {
@@ -699,7 +699,7 @@
     },
     "Injection (XSS)": {
       "folder": "injection_(xss)",
-      "total": 15907,
+      "total": 15908,
       "files": {
         "body_json": {
           "file": "injection_(xss)/body_json.json",
@@ -727,7 +727,7 @@
         },
         "query_parameter": {
           "file": "injection_(xss)/query_parameter.json",
-          "count": 14942
+          "count": 14943
         }
       }
     },

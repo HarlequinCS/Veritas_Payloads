@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-18T21:41:08Z",
-  "dataset_total": 346389,
+  "updated_at": "2026-12-19T20:58:15Z",
+  "dataset_total": 346390,
   "runs": [
+    {
+      "run_id": "50538725379",
+      "ran_at": "2026-12-19T20:58:15Z",
+      "trigger": "schedule",
+      "added": 1,
+      "total_after": 346390,
+      "elapsed_seconds": 12,
+      "sources": [
+        {
+          "name": "exploitdb",
+          "added": 1
+        }
+      ],
+      "run_url": "https://github.com/HarlequinCS/Veritas_Payloads/actions/runs/50538725379"
+    },
     {
       "run_id": "50393870950",
       "ran_at": "2026-12-18T21:41:08Z",

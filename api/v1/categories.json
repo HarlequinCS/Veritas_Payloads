@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346389,
+  "total_payloads": 346390,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -65,7 +65,7 @@
     {
       "category": "Injection (XSS)",
       "slug": "injection_xss",
-      "count": 15907,
+      "count": 15908,
       "pages": 16,
       "page_size": 1000,
       "injection_points": [
@@ -95,7 +95,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 14942
+          "count": 14943
         }
       ],
       "first_page": "categories/injection_xss/page/1.json"

