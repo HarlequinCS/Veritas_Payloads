@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-20T21:12:22Z",
-  "dataset_total": 346390,
+  "updated_at": "2026-12-22T00:09:24Z",
+  "dataset_total": 346395,
   "runs": [
+    {
+      "run_id": "50931838030",
+      "ran_at": "2026-12-22T00:09:24Z",
+      "trigger": "schedule",
+      "added": 5,
+      "total_after": 346395,
+      "elapsed_seconds": 9,
+      "sources": [
+        {
+          "name": "nuclei-templates",
+          "added": 5
+        }
+      ],
+      "run_url": "https://github.com/HarlequinCS/Veritas_Payloads/actions/runs/50931838030"
+    },
     {
       "run_id": "50680398242",
       "ran_at": "2026-12-20T21:12:22Z",
