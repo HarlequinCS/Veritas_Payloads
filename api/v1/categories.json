@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346395,
+  "total_payloads": 346411,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -171,7 +171,7 @@
     {
       "category": "Injection (SQLi)",
       "slug": "injection_sqli",
-      "count": 7900,
+      "count": 7914,
       "pages": 8,
       "page_size": 1000,
       "injection_points": [
@@ -197,7 +197,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 7437
+          "count": 7451
         }
       ],
       "first_page": "categories/injection_sqli/page/1.json"
@@ -469,7 +469,7 @@
     {
       "category": "Vulnerable & Outdated Components (CVE Paths)",
       "slug": "vulnerable_&_outdated_components_cve_paths",
-      "count": 3883,
+      "count": 3885,
       "pages": 4,
       "page_size": 1000,
       "injection_points": [
@@ -483,11 +483,11 @@
         },
         {
           "injection_point": "path_parameter",
-          "count": 2753
+          "count": 2754
         },
         {
           "injection_point": "query_parameter",
-          "count": 1120
+          "count": 1121
         }
       ],
       "first_page": "categories/vulnerable_&_outdated_components_cve_paths/page/1.json"
