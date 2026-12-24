@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346432,
+  "total_payloads": 346493,
   "total_categories": 65,
   "total_files": 190,
   "categories": {
@@ -527,7 +527,7 @@
     },
     "Injection (SQLi)": {
       "folder": "injection_(sqli)",
-      "total": 7930,
+      "total": 7991,
       "files": {
         "body_json": {
           "file": "injection_(sqli)/body_json.json",
@@ -551,7 +551,7 @@
         },
         "query_parameter": {
           "file": "injection_(sqli)/query_parameter.json",
-          "count": 7467
+          "count": 7528
         }
       }
     },
