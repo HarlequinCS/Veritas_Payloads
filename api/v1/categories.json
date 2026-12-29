@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346496,
+  "total_payloads": 346500,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -371,7 +371,7 @@
     {
       "category": "Injection (SSTI)",
       "slug": "injection_ssti",
-      "count": 4062,
+      "count": 4064,
       "pages": 5,
       "page_size": 1000,
       "injection_points": [
@@ -393,7 +393,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 349
+          "count": 351
         }
       ],
       "first_page": "categories/injection_ssti/page/1.json"
@@ -401,7 +401,7 @@
     {
       "category": "Software & Data Integrity Failures (Deserialization)",
       "slug": "software_&_data_integrity_failures_deserialization",
-      "count": 4027,
+      "count": 4029,
       "pages": 5,
       "page_size": 1000,
       "injection_points": [
@@ -439,7 +439,7 @@
         },
         {
           "injection_point": "query_parameter",
-          "count": 240
+          "count": 242
         }
       ],
       "first_page": "categories/software_&_data_integrity_failures_deserialization/page/1.json"

@@ -1,7 +1,7 @@
 {
   "category": "Injection (SSTI)",
   "slug": "injection_ssti",
-  "count": 4062,
+  "count": 4064,
   "pages": 5,
   "page_size": 1000,
   "injection_points": [
@@ -23,7 +23,7 @@
     },
     {
       "injection_point": "query_parameter",
-      "count": 349
+      "count": 351
     }
   ],
   "first_page": "categories/injection_ssti/page/1.json"

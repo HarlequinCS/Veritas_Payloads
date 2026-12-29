@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346496,
+  "total_payloads": 346500,
   "total_categories": 65,
   "total_files": 190,
   "categories": {
@@ -593,7 +593,7 @@
     },
     "Injection (SSTI)": {
       "folder": "injection_(ssti)",
-      "total": 4062,
+      "total": 4064,
       "files": {
         "body_json": {
           "file": "injection_(ssti)/body_json.json",
@@ -613,7 +613,7 @@
         },
         "query_parameter": {
           "file": "injection_(ssti)/query_parameter.json",
-          "count": 349
+          "count": 351
         }
       }
     },
@@ -967,7 +967,7 @@
     },
     "Software & Data Integrity Failures (Deserialization)": {
       "folder": "software_&_data_integrity_failures_(deserialization)",
-      "total": 4027,
+      "total": 4029,
       "files": {
         "body_binary": {
           "file": "software_&_data_integrity_failures_(deserialization)/body_binary.json",
@@ -1003,7 +1003,7 @@
         },
         "query_parameter": {
           "file": "software_&_data_integrity_failures_(deserialization)/query_parameter.json",
-          "count": 240
+          "count": 242
         }
       }
     },

