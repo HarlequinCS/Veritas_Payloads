@@ -7,7 +7,7 @@
   'use strict';
 
   /* ─── DATA ─── */
-  const TOTAL_PAYLOADS = 346500;
+  const TOTAL_PAYLOADS = 346501;
 
   const CATEGORIES = [
     { name: "Identification & Authentication Failures (Weak Passwords)", count: 78776 },
@@ -56,7 +56,7 @@
     { name: "Injection (SSRF)", count: 1618 },
     { name: "Injection (NoSQLi)", count: 1616 },
     { name: "Injection (Prototype Pollution)", count: 1427 },
-    { name: "Identification & Authentication Failures", count: 1401 },
+    { name: "Identification & Authentication Failures", count: 1402 },
     { name: "Injection (Format String)", count: 1356 },
     { name: "Broken Access Control", count: 1304 },
     { name: "Broken Access Control (IDOR)", count: 1281 },
@@ -589,7 +589,7 @@
       '<p>Start by cloning the repository or downloading the latest release from GitHub.</p>' + codeBlock('git clone https://github.com/HarlequinCS/Veritas_Payloads.git') },
     { t: 'Choose Your Format', s: 'Unified JSON or organized folders', body:
       '<p>The dataset is available as a single unified JSON file or split into category folders.</p>' + codeBlock(
-'Veritas_Payloads/\n  owasp_top10_payloads.json   # Unified (346,500 entries)\n  organize_payloads.py        # Splitter tool\n  payloads/                   # Organized by category\n    injection_(xss)/query_parameter.json\n    injection_(sqli)/query_parameter.json') },
+'Veritas_Payloads/\n  owasp_top10_payloads.json   # Unified (346,501 entries)\n  organize_payloads.py        # Splitter tool\n  payloads/                   # Organized by category\n    injection_(xss)/query_parameter.json\n    injection_(sqli)/query_parameter.json') },
     { t: 'Understand the Schema', s: 'Consistent, integration-ready structure', body:
       '<p>Each payload entry follows a consistent structure for easy integration.</p>' + codeBlock(
 '{\n  "payload_id": "OWP-0001",\n  "vulnerability_category": "Injection (SQLi)",\n  "injection_point": "query_parameter",\n  "payload_string": "\' OR \'1\'=\'1",\n  "validation": { "expected_status_code": 200, "success_regex": "error|sql" }\n}') },

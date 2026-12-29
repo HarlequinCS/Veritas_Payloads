@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346500,
+  "total_payloads": 346501,
   "total_categories": 65,
   "total_files": 190,
   "categories": {
@@ -165,7 +165,7 @@
     },
     "Identification & Authentication Failures": {
       "folder": "identification_&_authentication_failures",
-      "total": 1401,
+      "total": 1402,
       "files": {
         "body_json": {
           "file": "identification_&_authentication_failures/body_json.json",
@@ -189,7 +189,7 @@
         },
         "path_parameter": {
           "file": "identification_&_authentication_failures/path_parameter.json",
-          "count": 176
+          "count": 177
         },
         "query_parameter": {
           "file": "identification_&_authentication_failures/query_parameter.json",

@@ -1,6 +1,6 @@
 {
   "total_categories": 65,
-  "total_payloads": 346500,
+  "total_payloads": 346501,
   "categories": [
     {
       "category": "Identification & Authentication Failures (Weak Passwords)",
@@ -1033,7 +1033,7 @@
     {
       "category": "Identification & Authentication Failures",
       "slug": "identification_&_authentication_failures",
-      "count": 1401,
+      "count": 1402,
       "pages": 2,
       "page_size": 1000,
       "injection_points": [
@@ -1059,7 +1059,7 @@
         },
         {
           "injection_point": "path_parameter",
-          "count": 176
+          "count": 177
         },
         {
           "injection_point": "query_parameter",
