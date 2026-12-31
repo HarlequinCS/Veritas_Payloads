@@ -1,7 +1,7 @@
 {
   "category": "Injection (SQLi)",
   "slug": "injection_sqli",
-  "count": 7991,
+  "count": 7995,
   "pages": 8,
   "page_size": 1000,
   "injection_points": [
@@ -27,7 +27,7 @@
     },
     {
       "injection_point": "query_parameter",
-      "count": 7528
+      "count": 7532
     }
   ],
   "first_page": "categories/injection_sqli/page/1.json"

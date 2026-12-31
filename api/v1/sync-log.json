@@ -1,7 +1,22 @@
 {
-  "updated_at": "2026-12-30T23:21:43Z",
-  "dataset_total": 346501,
+  "updated_at": "2026-12-31T23:15:27Z",
+  "dataset_total": 346505,
   "runs": [
+    {
+      "run_id": "53053771030",
+      "ran_at": "2026-12-31T23:15:27Z",
+      "trigger": "schedule",
+      "added": 4,
+      "total_after": 346505,
+      "elapsed_seconds": 12,
+      "sources": [
+        {
+          "name": "sqlmap",
+          "added": 4
+        }
+      ],
+      "run_url": "https://github.com/HarlequinCS/Veritas_Payloads/actions/runs/53053771030"
+    },
     {
       "run_id": "52860870264",
       "ran_at": "2026-12-30T23:21:43Z",
