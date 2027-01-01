@@ -1,5 +1,5 @@
 {
-  "total_payloads": 346505,
+  "total_payloads": 346506,
   "total_categories": 65,
   "total_files": 190,
   "categories": {
@@ -319,7 +319,7 @@
     },
     "Injection (Command Injection)": {
       "folder": "injection_(command_injection)",
-      "total": 11998,
+      "total": 11999,
       "files": {
         "body_json": {
           "file": "injection_(command_injection)/body_json.json",
@@ -343,7 +343,7 @@
         },
         "query_parameter": {
           "file": "injection_(command_injection)/query_parameter.json",
-          "count": 11513
+          "count": 11514
         }
       }
     },
